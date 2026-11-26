@@ -8,6 +8,17 @@
   "submitter": "kaldan",
   "scorer_name": "cer",
   "headline_metric": 0.040683262936564844,
+  "public_summary": [
+    {
+      "key": "corpus",
+      "label": "Corpus CER",
+      "format": {
+        "style": "percent",
+        "decimals": 2
+      },
+      "value": 0.044559986832040745
+    }
+  ],
   "preferred_model": null,
   "model_link": "https://huggingface.co/BDRC/tibetan-ocr",
   "license": null,
