@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "submission_id": "5c2eada8-141d-4e8a-a81d-e24dba068bb5",
+  "challenge_id": "4d75b09c-92f6-4e68-87d5-6d324b3106e0",
+  "type": "model",
+  "name": "Yigzin-v1",
+  "description": "This model is fine-tuned on paddle VLM.",
+  "submitter": "kaldan",
+  "scorer_name": "cer",
+  "headline_metric": 0.040683262936564844,
+  "preferred_model": null,
+  "model_link": "https://huggingface.co/BDRC/tibetan-ocr",
+  "license": null,
+  "created_at": "2026-11-26T11:23:24.108871Z"
+}
