@@ -1,25 +1,30 @@
 {
   "schema_version": 1,
-  "id": "example",
-  "title": "Example challenge",
-  "description": "Placeholder. The sync worker overwrites this file when it creates a challenge repo from the template.",
+  "id": "4d75b09c-92f6-4e68-87d5-6d324b3106e0",
+  "title": "Tibetan OCR",
+  "description": "This is BDRC Yigzin benchmark challenge to recognize Tibetan text in image.",
   "category": "OCR",
   "scorer": {
     "name": "cer",
-    "label": "Character Error Rate",
+    "label": "Character Error Rate (CER)",
     "direction": "lower_is_better",
-    "params": { "language": "bo" },
-    "package_version": "0.0.0"
+    "params": {
+      "language": "bo"
+    },
+    "package_version": "0.2.0"
   },
   "data": {
     "id_field": "id",
     "inputs": "data/inputs.jsonl",
     "inputs_url": null,
-    "media_url": null,
+    "media_url": "https://pecha-tool-evaluation.s3.us-east-1.amazonaws.com/evalai/public/challenges/4d75b09c-92f6-4e68-87d5-6d324b3106e0/2243ddf5c1114497a3703f16cab8d138/media.zip",
     "sample_submission": "data/sample_submission.jsonl"
   },
   "submission_format": {
     "file_type": "jsonl",
-    "fields": ["id", "prediction"]
+    "fields": [
+      "id",
+      "prediction"
+    ]
   }
 }
